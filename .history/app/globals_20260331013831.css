@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+/* ===== COLOR VARIABLES ===== */
+:root {
+  --light: #ccccff;
+  --medium: #a3a3cc;
+  --primary: #5c5c99;
+  --dark: #292966;
+}
+
+/* ===== BODY STYLING ===== */
+body {
+  background: linear-gradient(135deg, #0b1120, #292966);
+  color: white;
+  overflow-x: hidden;
+}
+
+/* ===== FLOATING ANIMATIONS ===== */
+@keyframes float1 {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes float2 {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-14px);
+  }
+}
+
+@keyframes float3 {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+/* ===== REUSABLE FLOAT CLASSES ===== */
+.float-one {
+  animation: float1 3s ease-in-out infinite;
+}
+
+.float-two {
+  animation: float2 4s ease-in-out infinite;
+}
+
+.float-three {
+  animation: float3 3.5s ease-in-out infinite;
+}

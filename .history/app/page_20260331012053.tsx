@@ -1,0 +1,127 @@
+export default function Home() {
+  return (
+    <main className="min-h-screen text-white">
+      {/* ===== NAVBAR ===== */}
+      <nav className="sticky top-0 z-50 border-b border-white/10 bg-[#0b1120]/70 backdrop-blur-md">
+        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 sm:px-10 lg:px-16">
+          {/* Logo */}
+          <div className="text-2xl font-bold tracking-wide text-[#8f7cff]">
+            SK
+          </div>
+
+          {/* Desktop Menu */}
+          <ul className="hidden items-center gap-8 text-base font-medium text-white/80 md:flex">
+            <li className="cursor-pointer transition hover:text-[#8f7cff]">Home</li>
+            <li className="cursor-pointer transition hover:text-[#8f7cff]">About</li>
+            <li className="cursor-pointer transition hover:text-[#8f7cff]">Skills</li>
+            <li className="cursor-pointer transition hover:text-[#8f7cff]">Services</li>
+            <li className="cursor-pointer transition hover:text-[#8f7cff]">Projects</li>
+            <li className="cursor-pointer transition hover:text-[#8f7cff]">Contact</li>
+          </ul>
+
+          {/* Mobile Menu Button */}
+          <button className="rounded-lg border border-white/10 bg-white/5 px-4 py-2 text-sm text-white md:hidden">
+            Menu
+          </button>
+        </div>
+      </nav>
+
+      {/* ===== HERO SECTION ===== */}
+      <section className="relative overflow-hidden">
+        {/* Left blue glow */}
+        <div className="absolute left-[-120px] top-[180px] h-80 w-80 rounded-full bg-blue-500/10 blur-3xl"></div>
+
+        {/* Right purple glow */}
+        <div className="absolute right-[-140px] top-[90px] h-[430px] w-[430px] rounded-full bg-[#8f7cff]/20 blur-3xl"></div>
+
+        {/* Main hero container */}
+        <div className="mx-auto grid min-h-[calc(100vh-85px)] max-w-7xl items-center gap-10 px-6 py-10 sm:px-10 lg:grid-cols-2 lg:gap-8 lg:px-16">
+          
+          {/* ===== LEFT CONTENT ===== */}
+          <div className="text-center lg:text-left">
+            {/* Available badge */}
+            <div className="mb-6 inline-flex items-center gap-3 rounded-full border border-white/10 bg-white/5 px-5 py-2 text-sm text-white/90 backdrop-blur-md">
+              <span className="h-2.5 w-2.5 rounded-full bg-green-400"></span>
+              Available for Work
+            </div>
+
+            {/* Main heading */}
+            <h1 className="text-4xl font-extrabold leading-none sm:text-5xl md:text-6xl lg:text-[5rem]">
+              <span className="block text-white">Hi, I&apos;m</span>
+              <span className="block pt-2 text-[#8f7cff]">Shubham Kumar</span>
+            </h1>
+
+            {/* Subtitle */}
+            <h2 className="mt-6 text-xl font-bold text-white sm:text-2xl md:text-3xl">
+              Front-End Developer &amp; Machine Learning Enthusiast
+            </h2>
+
+            {/* Description */}
+            <p className="mt-6 max-w-xl text-base leading-8 text-white/70 sm:text-lg">
+              Building digital experiences with code and data. Computer Science
+              student passionate about creating intuitive web applications and
+              solving real-world problems.
+            </p>
+
+            {/* Buttons */}
+            <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row lg:items-start">
+              <button className="rounded-xl bg-[#7c5cff] px-8 py-4 text-lg font-semibold text-white shadow-lg shadow-[#7c5cff]/30 transition hover:opacity-90">
+                View My Work ↓
+              </button>
+
+              <button className="rounded-xl bg-white/5 px-8 py-4 text-lg font-semibold text-white backdrop-blur-md transition hover:bg-white/10">
+                Get In Touch
+              </button>
+            </div>
+          </div>
+
+          {/* ===== RIGHT SIDE IMAGE AREA ===== */}
+          <div className="relative mx-auto hidden h-[520px] w-full max-w-[620px] lg:block">
+            
+            {/* Main profile image circle */}
+            <div className="absolute left-[145px] top-[120px] z-10 flex h-[320px] w-[320px] items-center justify-center overflow-hidden rounded-full border-[5px] border-[#8f7cff] bg-[#1b1f3b] shadow-2xl">
+              <span className="text-lg text-white/70">Your Photo</span>
+            </div>
+
+            {/* Top left card */}
+            <div className="absolute left-[55px] top-[70px] rounded-3xl border border-white/10 bg-[#18233f]/95 px-6 py-5 shadow-xl backdrop-blur-md">
+              <p className="text-3xl font-bold text-white">8.0</p>
+              <p className="mt-1 text-lg text-white/70">CGPA Score</p>
+            </div>
+
+            {/* Top right card */}
+            <div className="absolute right-[20px] top-[115px] rounded-3xl border border-white/10 bg-[#18233f]/95 px-8 py-6 text-center shadow-xl backdrop-blur-md">
+              <p className="text-3xl text-white/90">&lt;/&gt;</p>
+              <p className="mt-2 text-2xl font-bold text-white">Web Dev</p>
+            </div>
+
+            {/* Bottom left card */}
+            <div className="absolute bottom-[120px] left-[35px] rounded-3xl border border-white/10 bg-[#18233f]/95 px-8 py-6 text-center shadow-xl backdrop-blur-md">
+              <p className="text-3xl text-white/90">⚡</p>
+              <p className="mt-2 text-2xl font-bold text-white">Fast Learner</p>
+            </div>
+
+            {/* Bottom right card */}
+            <div className="absolute bottom-[70px] right-[15px] rounded-3xl border border-white/10 bg-[#18233f]/95 px-8 py-6 text-center shadow-xl backdrop-blur-md">
+              <p className="text-3xl text-white/90">✧</p>
+              <p className="mt-2 text-2xl font-bold text-white">Creative</p>
+            </div>
+
+            {/* Bottom center card */}
+            <div className="absolute bottom-[10px] left-[260px] rounded-3xl border border-white/10 bg-[#18233f]/95 px-10 py-5 text-center shadow-xl backdrop-blur-md">
+              <p className="text-4xl font-bold text-white">4+</p>
+              <p className="mt-1 text-lg text-white/70">Projects Built</p>
+            </div>
+          </div>
+
+          {/* ===== MOBILE / TABLET SIMPLE IMAGE ===== */}
+          <div className="relative mx-auto flex h-[340px] w-full max-w-md items-center justify-center lg:hidden">
+            <div className="flex h-64 w-64 items-center justify-center overflow-hidden rounded-full border-[5px] border-[#8f7cff] bg-[#1b1f3b] shadow-2xl sm:h-72 sm:w-72">
+              <span className="text-lg text-white/70">Your Photo</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  );
+}
