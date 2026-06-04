@@ -54,7 +54,7 @@ export default function Home() {
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 sm:px-10 lg:px-16">
           {/* Logo */}
           <div className="text-2xl font-bold tracking-wide text-[#8f7cff]">
-            SV
+            S
           </div>
 
           {/* Desktop Menu */}

@@ -1,5 +1,8 @@
 "use client";
+
+import Image from "next/image";
 import { useState } from "react";
+
 export default function Home() {
 
   const [formData, setFormData] = useState({
@@ -51,7 +54,7 @@ export default function Home() {
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 sm:px-10 lg:px-16">
           {/* Logo */}
           <div className="text-2xl font-bold tracking-wide text-[#8f7cff]">
-            SV
+            S
           </div>
 
           {/* Desktop Menu */}
@@ -155,23 +158,28 @@ export default function Home() {
             
             {/* Main profile image circle */}
             <div className="absolute left-[160px] top-[140px] z-[1] flex h-[260px] w-[260px] items-center justify-center overflow-hidden rounded-full border-[5px] border-[#8f7cff] bg-[#1b1f3b] shadow-2xl">
-              <span className="text-lg text-white/70">Your Photo</span>
+              <img
+                  src="/profile.jpg"
+                  alt="Sanika Patil"
+                   
+                   className="h-full w-full object-cover"
+                  />
             </div>
 
             {/* Top card - CGPA */}
             <div className="float-one absolute left-[170px] top-[35px] z-20 rounded-3xl border border-white/10 bg-[#18233f]/95 px-6 py-4 shadow-xl backdrop-blur-md">
-              <p className="text-3xl font-bold text-white">8.0</p>
+              <p className="text-3xl font-bold text-white">8.85</p>
               <p className="mt-1 text-lg text-white/70">CGPA Score</p>
             </div>
 
             {/* Right card - Web Dev */}
-            <div className="float-two absolute right-[-70px] top-[150px] z-20 rounded-3xl border border-white/10 bg-[#18233f]/95 px-6 py-4 text-center shadow-xl backdrop-blur-md">
+            <div className="float-two absolute right-[-170px] top-[150px] z-20 rounded-3xl border border-white/10 bg-[#18233f]/95 px-6 py-4 text-center shadow-xl backdrop-blur-md">
               <p className="text-3xl text-white/90">&lt;/&gt;</p>
-              <p className="mt-2 text-2xl font-bold text-white">Web Dev</p>
+              <p className="mt-2 text-2xl font-bold text-white">Python Developer</p>
             </div>
 
             {/* Left bottom card - Fast Learner */}
-            <div className="float-three absolute bottom-[135px] left-[-35px] z-20 rounded-3xl border border-white/10 bg-[#18233f]/95 px-6 py-4 text-center shadow-xl backdrop-blur-md">
+            <div className="float-three absolute bottom-[180px] left-[-35px] z-20 rounded-3xl border border-white/10 bg-[#18233f]/95 px-6 py-4 text-center shadow-xl backdrop-blur-md">
               <p className="text-3xl text-white/90">⚡</p>
               <p className="mt-2 text-2xl font-bold text-white">Fast Learner</p>
             </div>
@@ -184,7 +192,7 @@ export default function Home() {
 
             {/* Bottom center card - Projects */}
             <div className="float-two absolute bottom-[-10px] left-[145px] z-20 rounded-3xl border border-white/10 bg-[#18233f]/95 px-8 py-4 text-center shadow-xl backdrop-blur-md">
-              <p className="text-4xl font-bold text-white">4+</p>
+              <p className="text-4xl font-bold text-white">8+</p>
               <p className="mt-1 text-lg text-white/70">Projects Built</p>
             </div>
           </div>
@@ -407,7 +415,7 @@ export default function Home() {
     {/* Frontend card 1*/}
     <div className="rounded-2xl border border-white/10 bg-[#18233f]/80 p-8">
       <h3 className="text-2xl font-bold text-white mb-4">
-        {"< >"} Front-End Development
+        💻 Front-End Development
       </h3>
 
       <p className="text-white/60 mb-6">
@@ -444,7 +452,7 @@ export default function Home() {
     {/* Card 3 */}
 <div className="rounded-2xl border border-white/10 bg-[#18233f] p-8">
   <h3 className="text-2xl font-bold text-white mb-4">
-    API Development
+    🔗 API Development
   </h3>
 
   <p className="text-white/60 mb-6">
@@ -461,7 +469,7 @@ export default function Home() {
 {/* Card 4 */}
 <div className="rounded-2xl border border-white/10 bg-[#18233f]/80 p-8">
   <h3 className="text-2xl font-bold text-white mb-4">
-    Database Management
+    🗄️ Database Management
   </h3>
 
   <p className="text-white/60 mb-6">
@@ -478,7 +486,7 @@ export default function Home() {
 {/* Card 5 */}
 <div className="rounded-2xl border border-white/10 bg-[#18233f]/80 p-8">
   <h3 className="text-2xl font-bold text-white mb-4">
-    Machine Learning Solutions
+    🤖 Machine Learning Solutions
   </h3>
 
   <p className="text-white/60 mb-6">
@@ -495,7 +503,7 @@ export default function Home() {
 {/* Card 6 */}
 <div className="rounded-2xl border border-white/10 bg-[#18233f]/80 p-8">
   <h3 className="text-2xl font-bold text-white mb-4">
-    Python Automation
+    ⚙️ Python Automation
   </h3>
 
   <p className="text-white/60 mb-6">
