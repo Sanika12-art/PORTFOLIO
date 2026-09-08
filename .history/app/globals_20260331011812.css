@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+:root {
+  --light: #ccccff;
+  --medium: #a3a3cc;
+  --primary: #5c5c99;
+  --dark: #292966;
+}
+
+body {
+  background: linear-gradient(135deg, #0b1120, #292966);
+  color: white;
+}
