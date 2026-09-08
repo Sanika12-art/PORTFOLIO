@@ -223,9 +223,11 @@ export default function Home() {
   </div> 
 
 </section>
-
 {/* ===== ABOUT SECTION ===== */}
-<section id="about" className="mx-auto max-w-6xl px-6 py-20 sm:px-10 lg:px-16">
+<section
+  id="about"
+  className="mx-auto max-w-6xl px-6 py-20 sm:px-10 lg:px-16"
+>
   
   {/* Heading */}
   <div className="text-center">
@@ -260,34 +262,57 @@ export default function Home() {
   {/* About text */}
   <div className="mt-10 rounded-2xl border border-white/10 bg-[#18233f]/80 p-8 text-white/80">
     <p>
-      I am a dedicated <span className="text-[#8f7cff]">IT graduate</span> with a strong interest in Python, data analysis, and machine learning. I am eager to begin my professional journey where I can contribute my technical skills, learn continuously, and build practical solutions to real-world problems.
+      I am a dedicated{" "}
+      <span className="text-[#8f7cff]">IT graduate</span> with a strong interest
+      in Python, data analysis, and machine learning. I am eager to begin my
+      professional journey where I can contribute my technical skills, learn
+      continuously, and build practical solutions to real-world problems.
     </p>
 
     <p className="mt-4">
-      I am a quick learner committed to continuous growth and achieving new heights in the tech industry.
+      I am a quick learner committed to continuous growth and achieving new
+      heights in the tech industry.
     </p>
   </div>
 
   {/* Education */}
   <div className="mt-10">
-    <div className="rounded-2xl border border-white/10 bg-[#18233f]/80 p-6">
-      <h3 className="mb-4 text-xl font-bold text-white">📍 Education</h3>
+    <div className="grid items-center gap-8 rounded-2xl border border-white/10 bg-[#18233f]/80 p-6 md:grid-cols-2">
 
-      <p className="text-lg font-semibold">
-        Bachelor of Science in Information Technology
-      </p>
+      {/* Left Side - Education Information */}
+      <div>
+        <h3 className="mb-4 text-xl font-bold text-white">
+          📍 Education
+        </h3>
 
-      <p className="text-white/70">
-        Pillai HOC College of Arts, Science and Commerce
-      </p>
+        <p className="text-lg font-semibold text-white">
+          Bachelor of Science in Information Technology
+        </p>
 
-      <p className="text-white/60">
-        2022–2025 | Completed
-      </p>
+        <p className="text-white/70">
+          Pillai HOC College of Arts, Science and Commerce
+        </p>
 
-      <div className="mt-4 inline-block rounded-full border border-white/10 px-4 py-1 text-sm text-white/80">
-        🎓 8.84 CGPA
+        <p className="text-white/60">
+          2022–2025 | Completed
+        </p>
+
+        <div className="mt-4 inline-block rounded-full border border-white/10 px-4 py-1 text-sm text-white/80">
+          🎓 8.84 CGPA
+        </div>
       </div>
+
+      {/* Right Side - College Image */}
+      <div className="flex justify-center md:justify-end">
+        <div className="h-44 w-full max-w-sm overflow-hidden rounded-xl border border-white/10">
+          <img
+            src="/pillai-college.jpg"
+            alt="Pillai HOC College of Arts, Science and Commerce"
+            className="h-full w-full object-cover"
+          />
+        </div>
+      </div>
+
     </div>
   </div>
 
@@ -560,7 +585,7 @@ export default function Home() {
       },
       {
         title: "Fake News Detection",
-        image: "/projects/fakenews.png",
+        image: "/projects/fake-news.png",
         link: "https://github.com/Sanika12-art/Sprint1",
       },
       {
@@ -665,70 +690,6 @@ export default function Home() {
 
 </section>
 
-{/* ===== CONTACT SECTION ===== */}
-<section id="contact" className="mx-auto max-w-5xl px-6 py-20 sm:px-10 lg:px-16">
-  <div className="text-center">
-    <h2 className="text-4xl font-bold sm:text-5xl">
-      Let&apos;s <span className="text-[#8f7cff]">Connect</span>
-    </h2>
-
-    <p className="mx-auto mt-4 max-w-3xl text-white/60">
-      I&apos;m actively seeking opportunities to contribute and grow. Feel free to
-      reach out for collaborations, freelance work, or just to say hello!
-    </p>
-  </div>
-
-  <div className="mt-12 rounded-2xl border border-white/10 bg-[#18233f]/80 p-6 shadow-xl sm:p-8">
-    <form onSubmit={handleSubmit} className="space-y-6">
-      <div>
-        <label className="mb-2 block text-sm font-medium text-white/90">Name</label>
-        <input
-          type="text"
-          name="name"
-          value={formData.name}
-          onChange={handleChange}
-          placeholder="Your name"
-          className="w-full rounded-xl border border-white/10 bg-[#1d2942] px-4 py-4 text-white outline-none placeholder:text-white/40 focus:border-[#8f7cff]"
-        />
-      </div>
-
-      <div>
-        <label className="mb-2 block text-sm font-medium text-white/90">Email</label>
-        <input
-          type="email"
-          name="email"
-          value={formData.email}
-          onChange={handleChange}
-          placeholder="your.email@example.com"
-          className="w-full rounded-xl border border-white/10 bg-[#1d2942] px-4 py-4 text-white outline-none placeholder:text-white/40 focus:border-[#8f7cff]"
-        />
-      </div>
-
-      <div>
-        <label className="mb-2 block text-sm font-medium text-white/90">Message</label>
-        <textarea
-          name="message"
-          rows={5}
-          value={formData.message}
-          onChange={handleChange}
-          placeholder="Tell me about your project or opportunity..."
-          className="w-full rounded-xl border border-white/10 bg-[#1d2942] px-4 py-4 text-white outline-none placeholder:text-white/40 focus:border-[#8f7cff]"
-        ></textarea>
-      </div>
-
-      <button
-        type="submit"
-        className="w-full rounded-xl bg-gradient-to-r from-[#6366f1] to-[#8b5cf6] px-6 py-4 text-lg font-semibold text-white transition hover:opacity-90"
-      >
-        Send Message
-      </button>
-
-      {status && (
-        <p className="text-center text-sm text-white/80">{status}</p>
-      )}
-    </form>
-  </div>
-</section>
 
 
 {/* ===== FOOTER ===== */}
