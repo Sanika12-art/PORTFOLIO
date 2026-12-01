@@ -155,6 +155,11 @@ export default function Home() {
 
       </h1> 
 
+      {/* Professional Title */}
+<p className="mt-5 text-lg font-semibold text-[#8f7cff] sm:text-xl md:text-2xl">
+  Assistant Professor | AI/ML Enthusiast
+</p>
+
       {/* Subtitle 
       <h2 className="mt-6 text-xl font-bold text-white sm:text-1xl md:text-2xl"> 
         Python Developer &amp; Machine Learning Enthusiast 
@@ -162,9 +167,13 @@ export default function Home() {
 
       {/* Description */} 
       <p className="mt-6 max-w-xl text-base leading-8 text-white/70 sm:text-lg"> 
-        Building intelligent applications using Python and Machine Learning.  
-        Passionate about developing data-driven solutions, creating efficient web applications,  
-        and solving real-world problems with clean and scalable code. 
+      Assistant Professor | AI/ML Enthusiast
+        
+        I am an AI/ML educator and technology enthusiast passionate about exploring Artificial Intelligence,
+         Machine Learning, and Generative AI. I enjoy teaching technical concepts, developing intelligent 
+         applications, and transforming innovative ideas into practical solutions using Python and modern 
+         technologies. 
+         
       </p> 
 
       {/* Buttons */} 
@@ -197,7 +206,7 @@ export default function Home() {
   {/* Main profile image circle */} 
   <div className="absolute left-[90px] top-[60px] z-[1] flex h-[400px] w-[400px] items-center justify-center overflow-hidden rounded-full border-[5px] border-[#8f7cff] bg-[#1b1f3b] shadow-2xl"> 
     <img 
-      src="/profile.jpg" 
+      src="/profile" 
       alt="Sanika Patil" 
       className="h-full w-full object-cover" 
     /> 
