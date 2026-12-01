@@ -223,6 +223,7 @@ export default function Home() {
   </div> 
 
 </section>
+
 {/* ===== ABOUT SECTION ===== */}
 <section
   id="about"
@@ -312,6 +313,38 @@ export default function Home() {
           />
         </div>
       </div>
+
+    </div>
+  </div>
+
+  {/* Experience */}
+  <div className="mt-8">
+    <div className="grid items-center gap-8 rounded-2xl border border-white/10 bg-[#18233f]/80 p-6 md:grid-cols-2">
+
+      {/* Left Side - Experience Information */}
+      <div>
+        <h3 className="mb-4 text-xl font-bold text-white">
+          💼 Experience
+        </h3>
+
+        <p className="text-lg font-semibold text-white">
+          Assistant Professor – AI/ML Department
+        </p>
+
+        <p className="text-white/70">
+          Dilkap Research Institute of Engineering And Management Studies
+        </p>
+
+        <p className="text-white/60">
+          October 2026 – Present
+        </p>
+
+        <div className="mt-4 inline-block rounded-full border border-white/10 px-4 py-1 text-sm text-white/80">
+          👩‍🏫 Teaching & Academic Experience
+        </div>
+      </div>
+
+     
 
     </div>
   </div>
