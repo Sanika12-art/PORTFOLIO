@@ -206,7 +206,7 @@ export default function Home() {
   {/* Main profile image circle */} 
   <div className="absolute left-[90px] top-[60px] z-[1] flex h-[400px] w-[400px] items-center justify-center overflow-hidden rounded-full border-[5px] border-[#8f7cff] bg-[#1b1f3b] shadow-2xl"> 
     <img 
-      src="/profile" 
+      src="/profile.jpeg" 
       alt="Sanika Patil" 
       className="h-full w-full object-cover" 
     /> 
@@ -221,7 +221,7 @@ export default function Home() {
   {/* Main profile image */} 
   <div className="relative flex h-80 w-80 items-center justify-center overflow-hidden rounded-full border-[5px] border-[#8f7cff] bg-[#1b1f3b] shadow-2xl sm:h-[360px] sm:w-[360px]"> 
     <img 
-      src="/profile.jpg" 
+      src="/profile.jpeg" 
       alt="Sanika Patil" 
       className="h-full w-full object-cover" 
     /> 
