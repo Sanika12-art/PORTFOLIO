@@ -167,7 +167,7 @@ export default function Home() {
 
       {/* Description */} 
       <p className="mt-6 max-w-xl text-base leading-8 text-white/70 sm:text-lg"> 
-      Assistant Professor | AI/ML Enthusiast
+      
         
         I am an AI/ML educator and technology enthusiast passionate about exploring Artificial Intelligence,
          Machine Learning, and Generative AI. I enjoy teaching technical concepts, developing intelligent 
