@@ -200,32 +200,20 @@ export default function Home() {
     </div> 
     
 
-{/* ===== RIGHT SIDE PROFILE IMAGE (DESKTOP) ===== */}
-<div className="relative ml-auto hidden h-[520px] w-full max-w-[620px] lg:block"> 
-  
-  {/* Main profile image circle */} 
-  <div className="absolute left-[90px] top-[60px] z-[1] flex h-[400px] w-[400px] items-center justify-center overflow-hidden rounded-full border-[5px] border-[#8f7cff] bg-[#1b1f3b] shadow-2xl"> 
-    <img 
-      src="/profile.jpeg" 
-      alt="Sanika Patil" 
-      className="h-full w-full object-cover" 
-    /> 
-  </div> 
 
-</div> 
+{/* ===== RESPONSIVE PROFILE IMAGE ===== */}
+<div className="relative mx-auto flex h-[430px] w-full max-w-[620px] items-center justify-center lg:ml-auto lg:h-[520px]">
 
+  {/* Main Profile Image Circle */}
+  <div className="relative z-[1] flex h-72 w-72 items-center justify-center overflow-hidden rounded-full border-[5px] border-[#8f7cff] bg-[#1b1f3b] shadow-2xl sm:h-[360px] sm:w-[360px] lg:h-[400px] lg:w-[400px]">
 
-{/* ===== MOBILE / TABLET IMAGE ===== */} 
-<div className="relative mx-auto flex h-[430px] w-full max-w-md items-center justify-center lg:hidden"> 
+    <img
+      src="/profile.jpeg"
+      alt="Sanika Patil"
+      className="h-full w-full rounded-full object-cover"
+    />
 
-  {/* Main profile image */} 
-  <div className="relative flex h-80 w-80 items-center justify-center overflow-hidden rounded-full border-[5px] border-[#8f7cff] bg-[#1b1f3b] shadow-2xl sm:h-[360px] sm:w-[360px]"> 
-    <img 
-      src="/profile.jpeg" 
-      alt="Sanika Patil" 
-      className="h-full w-full object-cover" 
-    /> 
-  </div> 
+  </div>
 
 </div>
 
