@@ -624,51 +624,160 @@ export default function Home() {
         title: "FurSaver",
         image: "/projects/fursaver.png",
         link: "https://github.com/Sanika12-art/FurSaver",
+        description:
+          "An AI-powered animal health diagnosis system that identifies cats and dogs and detects potential diseases using YOLOv8 and custom-trained deep learning models. Includes disease reports, donation management, and email feedback.",
+        techStack: [
+          "Python",
+          "Flask",
+          "YOLOv8",
+          "Keras / CNN",
+          "MongoDB",
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "PayPal API"
+        ],
       },
+
       {
         title: "Fake News Detection",
         image: "/projects/fake-news.png",
         link: "https://github.com/Sanika12-art/Sprint1",
+        description:
+          "A machine learning-based web application that analyzes news articles and predicts whether the content is Real or Fake. Uses NLP and Logistic Regression with confidence scores and prediction history.",
+        techStack: [
+          "Python",
+          "FastAPI",
+          "Machine Learning",
+          "NLP",
+          "Logistic Regression",
+          "TF-IDF",
+          "Scikit-learn",
+          "PostgreSQL",
+          "Pandas",
+          "NumPy"
+        ],
       },
+
       {
         title: "CSV Explorer",
         image: "/projects/csv-explorer.png",
         link: "https://github.com/Sanika12-art/csv-explorer-web-app",
+        description:
+          "A web-based CSV data exploration tool that allows users to upload, preview, search, filter, and sort datasets. Provides data insights such as missing values, duplicate records, and upload history.",
+        techStack: [
+          "Python",
+          "Flask",
+          "Pandas",
+          "MySQL",
+          "HTML",
+          "CSS",
+          "Jinja2"
+        ],
       },
+
       {
         title: "Resume Analyzer",
         image: "/projects/resume-analyzer.png",
         link: "https://github.com/Sanika12-art/smart-resume-analyzer",
+        description:
+          "An AI-powered resume analysis application that extracts skills from PDF resumes, compares them with selected job roles, calculates match scores, identifies missing skills, and stores analysis history.",
+        techStack: [
+          "Python",
+          "React.js",
+          "FastAPI",
+          "REST API",
+          "MySQL",
+          "pdfplumber",
+          "HTML",
+          "CSS"
+        ],
       },
+
       {
         title: "Portfolio Website",
         image: "/projects/portfolio.png",
         link: "#",
+        description:
+          "A personal portfolio website showcasing my professional profile, education, experience, technical skills, services, and projects through a responsive and modern interface.",
+        techStack: [
+          "Next.js",
+          "React",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
       },
+
       {
         title: "FileFlow Manager",
         image: "/projects/fileflow.png",
         link: "https://github.com/Sanika12-art/FileFlow-File-Manager-Web-Application",
+        description:
+          "A Flask-based file management web application that allows users to upload, download, search, and delete files through a simple interface with drag-and-drop functionality.",
+        techStack: [
+          "Python",
+          "Flask",
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "Jinja2"
+        ],
       },
+
       {
         title: "AutoFlow Automation",
         image: "/projects/autoflow.png",
         link: "https://github.com/Sanika12-art/autoflow-python-automation",
+        description:
+          "A Python-based automation tool designed to execute scheduled tasks, process TXT, PDF, and image files, and maintain execution logs using a modular architecture and background scheduling.",
+        techStack: [
+          "Python",
+          "Task Scheduling",
+          "File Processing",
+          "Logging",
+          "Modular Programming"
+        ],
       },
+
       {
         title: "Cat Dog Classifier",
         image: "/projects/cat-dog.png",
         link: "https://github.com/Sanika12-art/Cat-Dog_image_classification",
+        description:
+          "A deep learning image classification project that identifies whether an uploaded image contains a cat or a dog using a custom-trained Convolutional Neural Network.",
+        techStack: [
+          "Python",
+          "TensorFlow",
+          "Keras",
+          "CNN",
+          "NumPy",
+          "Deep Learning"
+        ],
       },
+
       {
         title: "Job Market Analyzer",
         image: "/projects/job-market.png",
         link: "#",
+        description:
+          "Project description will be updated after verifying the project repository and its actual implementation.",
+        techStack: [],
       },
+
       {
         title: "Customer Churn Dashboard",
         image: "/projects/customer-churn.png",
         link: "https://github.com/Sanika12-art/Customer_Churn_Dashboard",
+        description:
+          "A customer churn prediction and analytics project that uses machine learning to estimate churn probabilities, identify important factors using SHAP, and visualize customer risk insights through an interactive Power BI dashboard.",
+        techStack: [
+          "Python",
+          "Machine Learning",
+          "SHAP",
+          "Power BI",
+          "Data Preprocessing",
+          "Data Visualization"
+        ],
       },
     ];
 
@@ -695,23 +804,20 @@ export default function Home() {
             </h3>
 
             {/* Description */}
-            <p className="mt-2 text-sm text-white/60">
-              Short description about the project.
+            <p className="mt-2 text-sm leading-relaxed text-white/60">
+              {project.description}
             </p>
 
-            {/* Tech */}
+            {/* Technology Stack */}
             <div className="mt-3 flex flex-wrap gap-2 text-xs">
-              <span className="border border-white/10 px-3 py-1 rounded-full">
-                HTML
-              </span>
-
-              <span className="border border-white/10 px-3 py-1 rounded-full">
-                CSS
-              </span>
-
-              <span className="border border-white/10 px-3 py-1 rounded-full">
-                JS
-              </span>
+              {project.techStack.map((tech, index) => (
+                <span
+                  key={index}
+                  className="border border-white/10 px-3 py-1 rounded-full text-white/80"
+                >
+                  {tech}
+                </span>
+              ))}
             </div>
 
             {/* View Code Button */}
@@ -731,7 +837,6 @@ export default function Home() {
   })()}
 
 </section>
-
 
 
 {/* ===== FOOTER ===== */}
